@@ -3,7 +3,7 @@
 ## Overview
 This project analyzes **customer churn** using decision tree classification on a simulated MTN Nigeria telecom dataset. The focus is on understanding **key churn drivers**, comparing model behaviors (underfitting vs overfitting) and making **business-relevant recommendations**, rather than maximizing predictive accuracy.
 
-## Objective
+## Objectives
 - Identify key drivers of customer churn
 - Compare shallow, deep and regularized decision tree classifiers & logistic regression model
 - Evaluate models using precision, recall, F1-score and confusion matrices
